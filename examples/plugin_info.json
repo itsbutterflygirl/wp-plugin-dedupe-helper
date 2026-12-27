@@ -1,0 +1,1 @@
+{"name":"Example Plugin","sections":{"changelog":"<h4>2.0.0</h4><ul><li>Security: fixed stored XSS in settings page (CVE-2026-0000).</li></ul><h4>1.9.0</h4><ul><li>New: export button.</li></ul>"},"slug":"example-plugin","version":"2.0.0"}
